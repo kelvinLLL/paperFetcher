@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Paper Ranker UI</title>
+</head>
+<body>
+  <h2>AI Paper Ranking</h2>
+
+  <label>Days Back: <input type="number" id="days_back" value="3" /></label><br/>
+  <label>Max Results: <input type="number" id="max_results" value="20" /></label><br/>
+  <label>Top K: <input type="number" id="top_k" value="5" /></label><br/>
+  <label>Summary? <input type="checkbox" id="do_summary" /></label><br/>
+  <button onclick="fetchResults()">Run</button>
+
+  <pre id="results"></pre>
+
+  <script>
+    async function fetchResults() {
+      const days = document.getElementById("days_back").value;
+      const maxr = document.getElementById("max_results").value;
+      const topk = document.getElementById("top_k").value;
+      const summary = document.getElementById("do_summary").checked;
+      const baseUrl = "https://e4dcbd600b95.ngrok-free.app/";  // 🔁 Replace with printed ngrok URL
+
+      const url = `${baseUrl}/run?days_back=${days}&max_results=${maxr}&top_k=${topk}&do_summary=${summary}`;
+
+      const res = await fetch(url);
+      const json = await res.json();
+      document.getElementById("results").textContent = JSON.stringify(json.results, null, 2);
+    }
+  </script>
+</body>
+</html>

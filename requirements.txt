@@ -1,0 +1,8 @@
+pandas
+requests
+tqdm
+beautifulsoup4
+dashscope
+textwrap3
+feedparser
+python-dotenv

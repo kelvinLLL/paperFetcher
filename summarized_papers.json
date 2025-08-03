@@ -1,0 +1,114 @@
+[
+  {
+    "arxiv_id":"2507.23784v1",
+    "title":"SUB: Benchmarking CBM Generalization via Synthetic Attribute   Substitutions",
+    "published":"2025-07-31T17:59:40Z",
+    "updated":"2025-07-31T17:59:40Z",
+    "summary":"The paper introduces SUB, a synthetic benchmark with 38,400 images derived from the CUB dataset, designed to evaluate the generalization of Concept Bottleneck Models (CBMs) under concept substitutions. It proposes a novel Tied Diffusion Guidance (TDG) method to generate images with controlled attributes, ensuring accurate bird class and concept alignment. This benchmark enables rigorous assessment of CBMs' robustness to distribution shifts and supports the development of more reliable interpretable AI models.",
+    "link_abs":"http:\/\/arxiv.org\/abs\/2507.23784v1",
+    "link_pdf":"http:\/\/arxiv.org\/pdf\/2507.23784v1",
+    "authors":[
+      "Jessica Bader",
+      "Leander Girrbach",
+      "Stephan Alaniz",
+      "Zeynep Akata"
+    ],
+    "primary_category":"Computer Vision and Pattern Recognition (cs.CV)",
+    "doi":"https:\/\/doi.org\/10.48550\/arXiv.2507.23784",
+    "abstract":"Concept Bottleneck Models (CBMs) and other concept-based interpretable models show great promise for making AI applications more transparent, which is essential in fields like medicine. Despite their success, we demonstrate that CBMs struggle to reliably identify the correct concepts under distribution shifts. To assess the robustness of CBMs to concept variations, we introduce SUB: a fine-grained image and concept benchmark containing 38,400 synthetic images based on the CUB dataset. To create SUB, we select a CUB subset of 33 bird classes and 45 concepts to generate images which substitute a specific concept, such as wing color or belly pattern. We introduce a novel Tied Diffusion Guidance (TDG) method to precisely control generated images, where noise sharing for two parallel denoising processes ensures that both the correct bird class and the correct attribute are generated. This novel benchmark enables rigorous evaluation of CBMs and similar interpretable models, contributing to the development of more robust methods. Our code is available at this https URL and the dataset at this http URL.",
+    "input_tokens":293,
+    "output_tokens":98
+  },
+  {
+    "arxiv_id":"2507.23779v1",
+    "title":"Phi-Ground Tech Report: Advancing Perception in GUI Grounding",
+    "published":"2025-07-31T17:59:09Z",
+    "updated":"2025-07-31T17:59:09Z",
+    "summary":"This paper introduces the Phi-Ground model family, which achieves state-of-the-art performance in GUI grounding tasks, with 43.2% accuracy on ScreenSpot-pro and 27.2% on UI-Vision. The study provides insights into improving grounding models through detailed empirical analysis of data collection and training processes. The findings contribute to advancing perception in computer use agents and other related tasks.",
+    "link_abs":"http:\/\/arxiv.org\/abs\/2507.23779v1",
+    "link_pdf":"http:\/\/arxiv.org\/pdf\/2507.23779v1",
+    "authors":[
+      "Miaosen Zhang",
+      "Ziqiang Xu",
+      "Jialiang Zhu",
+      "Qi Dai",
+      "Kai Qiu",
+      "Yifan Yang",
+      "Chong Luo",
+      "Tianyi Chen",
+      "Justin Wagle",
+      "Tim Franklin",
+      "Baining Guo"
+    ],
+    "primary_category":"Computer Vision and Pattern Recognition (cs.CV)",
+    "doi":"https:\/\/doi.org\/10.48550\/arXiv.2507.23779",
+    "abstract":"With the development of multimodal reasoning models, Computer Use Agents (CUAs), akin to Jarvis from \\textit{\"Iron Man\"}, are becoming a reality. GUI grounding is a core component for CUAs to execute actual actions, similar to mechanical control in robotics, and it directly leads to the success or failure of the system. It determines actions such as clicking and typing, as well as related parameters like the coordinates for clicks. Current end-to-end grounding models still achieve less than 65\\% accuracy on challenging benchmarks like ScreenSpot-pro and UI-Vision, indicating they are far from being ready for deployment. % , as a single misclick can result in unacceptable consequences. In this work, we conduct an empirical study on the training of grounding models, examining details from data collection to model training. Ultimately, we developed the \\textbf{Phi-Ground} model family, which achieves state-of-the-art performance across all five grounding benchmarks for models under $10B$ parameters in agent settings. In the end-to-end model setting, our model still achieves SOTA results with scores of \\textit{\\textbf{43.2}} on ScreenSpot-pro and \\textit{\\textbf{27.2}} on UI-Vision. We believe that the various details discussed in this paper, along with our successes and failures, not only clarify the construction of grounding models but also benefit other perception tasks. Project homepage: \\href{this https URL}{this https URL}",
+    "input_tokens":378,
+    "output_tokens":80
+  },
+  {
+    "arxiv_id":"2507.23777v1",
+    "title":"XSpecMesh: Quality-Preserving Auto-Regressive Mesh Generation   Acceleration via Multi-Head Speculative Decoding",
+    "published":"2025-07-31T17:58:30Z",
+    "updated":"2025-07-31T17:58:30Z",
+    "summary":"The paper introduces XSpecMesh, a method that accelerates auto-regressive mesh generation by using multi-head speculative decoding to predict multiple tokens in parallel, while maintaining high-quality output. It includes a verification and resampling strategy to ensure quality and a distillation approach to improve prediction accuracy. The method achieves a 1.7x speedup without compromising generation quality.",
+    "link_abs":"http:\/\/arxiv.org\/abs\/2507.23777v1",
+    "link_pdf":"http:\/\/arxiv.org\/pdf\/2507.23777v1",
+    "authors":[
+      "Dian Chen",
+      "Yansong Qu",
+      "Xinyang Li",
+      "Ming Li",
+      "Shengchuan Zhang"
+    ],
+    "primary_category":"Graphics (cs.GR)",
+    "doi":"https:\/\/doi.org\/10.48550\/arXiv.2507.23777",
+    "abstract":"Current auto-regressive models can generate high-quality, topologically precise meshes; however, they necessitate thousands-or even tens of thousands-of next-token predictions during inference, resulting in substantial latency. We introduce XSpecMesh, a quality-preserving acceleration method for auto-regressive mesh generation models. XSpecMesh employs a lightweight, multi-head speculative decoding scheme to predict multiple tokens in parallel within a single forward pass, thereby accelerating inference. We further propose a verification and resampling strategy: the backbone model verifies each predicted token and resamples any tokens that do not meet the quality criteria. In addition, we propose a distillation strategy that trains the lightweight decoding heads by distilling from the backbone model, encouraging their prediction distributions to align and improving the success rate of speculative predictions. Extensive experiments demonstrate that our method achieves a 1.7x speedup without sacrificing generation quality. Our code will be released.",
+    "input_tokens":265,
+    "output_tokens":73
+  },
+  {
+    "arxiv_id":"2507.23773v1",
+    "title":"SimuRA: Towards General Goal-Oriented Agent via Simulative Reasoning   Architecture with LLM-Based World Model",
+    "published":"2025-07-31T17:57:20Z",
+    "updated":"2025-07-31T17:57:20Z",
+    "summary":"The paper introduces SimuRA, a goal-oriented AI agent architecture that uses a large language model (LLM)-based world model to enable simulative reasoning, overcoming the limitations of traditional autoregressive LLMs. By leveraging a concept-rich latent space, SimuRA demonstrates significant improvements in complex tasks like web browsing, achieving a 32.2% success rate in flight searches and up to 124% better performance compared to autoregressive planning. The work paves the way for developing a general, superintelligent agent capable of acting effectively across diverse environments.",
+    "link_abs":"http:\/\/arxiv.org\/abs\/2507.23773v1",
+    "link_pdf":"http:\/\/arxiv.org\/pdf\/2507.23773v1",
+    "authors":[
+      "Mingkai Deng",
+      "Jinyu Hou",
+      "Yilin Shen",
+      "Hongxia Jin",
+      "Graham Neubig",
+      "Zhiting Hu",
+      "Eric Xing"
+    ],
+    "primary_category":"Artificial Intelligence (cs.AI)",
+    "doi":"https:\/\/doi.org\/10.48550\/arXiv.2507.23773",
+    "abstract":"AI agents built on large language models (LLMs) hold enormous promise, but current practice focuses on a one-task-one-agent approach, which not only falls short of scalability and generality, but also suffers from the fundamental limitations of autoregressive LLMs. On the other hand, humans are general agents who reason by mentally simulating the outcomes of their actions and plans. Moving towards a more general and powerful AI agent, we introduce SimuRA, a goal-oriented architecture for generalized agentic reasoning. Based on a principled formulation of optimal agent in any environment, \\modelname overcomes the limitations of autoregressive reasoning by introducing a world model for planning via simulation. The generalized world model is implemented using LLM, which can flexibly plan in a wide range of environments using the concept-rich latent space of natural language. Experiments on difficult web browsing tasks show that \\modelname improves the success of flight search from 0\\% to 32.2\\%. World-model-based planning, in particular, shows consistent advantage of up to 124\\% over autoregressive planning, demonstrating the advantage of world model simulation as a reasoning paradigm. We are excited about the possibility for training a single, general agent model based on LLMs that can act superintelligently in all environments. To start, we make SimuRA, a web-browsing agent built on \\modelname with pretrained LLMs, available as a research demo for public testing.",
+    "input_tokens":385,
+    "output_tokens":118
+  },
+  {
+    "arxiv_id":"2507.23771v1",
+    "title":"Consensus-Driven Active Model Selection",
+    "published":"2025-07-31T17:56:28Z",
+    "updated":"2025-07-31T17:56:28Z",
+    "summary":"This paper introduces CODA, a consensus-driven active model selection method that uses probabilistic modeling and Bayesian inference to efficiently identify the best machine learning model with minimal labeling effort. By leveraging model agreement and disagreement, CODA prioritizes the most informative data points for labeling, significantly reducing the annotation cost compared to existing methods. The approach is validated across 26 benchmark tasks, demonstrating up to 70% reduction in annotation effort.",
+    "link_abs":"http:\/\/arxiv.org\/abs\/2507.23771v1",
+    "link_pdf":"http:\/\/arxiv.org\/pdf\/2507.23771v1",
+    "authors":[
+      "Justin Kay",
+      "Grant Van Horn",
+      "Subhransu Maji",
+      "Daniel Sheldon",
+      "Sara Beery"
+    ],
+    "primary_category":"Machine Learning (cs.LG)",
+    "doi":"https:\/\/doi.org\/10.48550\/arXiv.2507.23771",
+    "abstract":"The widespread availability of off-the-shelf machine learning models poses a challenge: which model, of the many available candidates, should be chosen for a given data analysis task? This question of model selection is traditionally answered by collecting and annotating a validation dataset -- a costly and time-intensive process. We propose a method for active model selection, using predictions from candidate models to prioritize the labeling of test data points that efficiently differentiate the best candidate. Our method, CODA, performs consensus-driven active model selection by modeling relationships between classifiers, categories, and data points within a probabilistic framework. The framework uses the consensus and disagreement between models in the candidate pool to guide the label acquisition process, and Bayesian inference to update beliefs about which model is best as more information is collected. We validate our approach by curating a collection of 26 benchmark tasks capturing a range of model selection scenarios. CODA outperforms existing methods for active model selection significantly, reducing the annotation effort required to discover the best model by upwards of 70% compared to the previous state-of-the-art. Code and data are available at this https URL.",
+    "input_tokens":293,
+    "output_tokens":86
+  }
+]
